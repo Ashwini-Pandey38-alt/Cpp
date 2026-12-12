@@ -40,3 +40,23 @@ int main(){
 }
 
 //USE THIS TO RUN THE CODE IN TERMINAL(g++ first.cpp -o first.exe .\first.exe)
+
+//WAP to print the the pattern if number 1 to 4 four four times
+
+#include<iostream>
+
+using namespace std;
+int main(){
+    
+    int n=5;
+    for (int i=1;i<=n;i++){
+        for(int k;k<=n;k++){
+            cout<<i<<" ";
+
+        }
+        cout<<endl;
+
+    }
+    return 0;
+}
+
