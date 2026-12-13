@@ -62,19 +62,38 @@
 // }
 
 
-//
+// // creating the half pyramid
+// #include<iostream>
+
+// using namespace std;
+
+// int main(){
+//     for(int i=1;i<=4;i++){
+//         for(int k=1;k<=i;k++){
+//             cout<<"*"<<" ";
+
+//         }
+//         cout<<endl;
+//     }
+//     return 0 ;
+
+// }
+
+
 #include<iostream>
 
 using namespace std;
 
 int main(){
-    for(int i=1;i<=4;i++){
-        for(int k=1;k<=i;k++){
-            cout<<"*"<<" ";
+    int n;
+    cout<<"enter the value";
+    cin>>n;
+    for (int i=1;i<=n;i++){
+        for(int k=1;k<=(n-i+1);k++){
+           cout<<'*'<<" ";
 
         }
         cout<<endl;
     }
     return 0 ;
-
 }
