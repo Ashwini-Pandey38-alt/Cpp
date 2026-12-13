@@ -47,11 +47,12 @@ int main(){
 
 using namespace std;
 int main(){
+
     
-    int n=5;
-    for (int i=1;i<=n;i++){
-        for(int k;k<=n;k++){
-            cout<<i<<" ";
+    
+    for(int i=1;i<=4;i++){
+        for(int k=1;k<=4;k++){
+            cout<<k<<" ";
 
         }
         cout<<endl;
