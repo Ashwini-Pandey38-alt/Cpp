@@ -98,26 +98,44 @@
 //     return 0 ;
 // }
 
+// #include<iostream>
+// using namespace std;
+// int main(){
+//     int n;
+//     cout<<"enter the value===";
+//     cin>>n;
+    
+//     for (int i=1;i<=n;i++){
+//         for(int k=1;k<=i;k++){
+//             if ((i + k) % 2 == 0) {
+
+//                 cout << 1;
+//             } else {
+//                 cout << 0;
+//             }
+//         }
+//         cout<<endl;
+            
+            
+//     }
+    
+// }
+
+
+// Print the RhombusPattern.(first pattern i have done in my own)
 #include<iostream>
 using namespace std;
 int main(){
-    int n;
-    cout<<"enter the value===";
-    cin>>n;
-    
+    int n=5;
     for (int i=1;i<=n;i++){
-        for(int k=1;k<=i;k++){
-            if ((i + k) % 2 == 0) {
+        for(int k=1;k<=(n-i);k++){
+            cout<<" ";
 
-                cout << 1;
-            } else {
-                cout << 0;
-            }
+        }
+         for(int k=1;k<=n;k++){
+            cout<<"*";
+
         }
         cout<<endl;
-            
-            
     }
-    
 }
-    
