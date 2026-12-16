@@ -97,7 +97,7 @@ int main(){
     }
     return 0 ;
 }
-
+//: Print the 0-1Triangle Pattern. 
 #include<iostream>
 using namespace std;
 int main(){
@@ -122,7 +122,7 @@ int main(){
 }
 
 
-Print the RhombusPattern.(first pattern i have done in my own)
+//Print the RhombusPattern.(first pattern i have done in my own)
 #include<iostream>
 using namespace std;
 int main(){
